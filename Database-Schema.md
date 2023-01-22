@@ -1,0 +1,1 @@
+<img width="840" alt="meetup_dbdiagram" src="https://user-images.githubusercontent.com/106803067/192572123-46457ea7-fb40-411e-be93-26b8a094939f.png">
