@@ -1,0 +1,3 @@
+- Support for authentication via creation of a user account tied to e-mail, allowing verification of membership, attendance, and group/event organizer.
+- Relevant details of groups/events can be viewed as a list of cards or an individual page when a card is clicked on, displaying info such as time, location, images, bios, etc.
+- Organizers of groups and events can also fully edit and delete such details after creation.
